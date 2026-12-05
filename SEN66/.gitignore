@@ -1,0 +1,10 @@
+Core/App/token.h
+Debug/
+Release/
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.cyclo
+*.su
