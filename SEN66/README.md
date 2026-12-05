@@ -1,7 +1,7 @@
 # SATY Pump Firmware (STM32F407) – with SEN66 Module
 
-Firmware for a pump controller on STM32F407VET6, running FreeRTOS. Developed by
-[team / company name]. This repository is published as a reference for organizing
+Firmware for a pump controller on STM32F407VET6, running FreeRTOS. 
+This repository is published as a reference for organizing
 files in embedded firmware that uses FreeRTOS, RTC, FatFS and SIM7600 connectivity.
 
 ## My Contributions
@@ -41,5 +41,3 @@ SEN66 –I2C1→ STM32 (TaskDocCamBien) → application layer → TaskPostDataMQ
 ## Build and Flash
 Open the project in STM32CubeIDE, build it, and flash it to an STM32F407VET6 board.
 
-## License
-[Per team / company policy. If unclear, use: "No license to reuse granted; for reference only."]
